@@ -1,0 +1,136 @@
+.about {
+  padding: 5rem 2rem;
+  background: radial-gradient(circle at top right, #2a1a4a 0%, #0b1120 45%);
+  color: #e2e8f0;
+}
+
+.about-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.about-tag {
+  display: inline-block;
+  margin: 0 0 0.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #fb923c, #a855f7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.about-title {
+  margin: 0 0 1.5rem;
+  font-size: clamp(2.8rem, 8vw, 4.5rem);
+  line-height: 1;
+  color: #fff;
+}
+
+.about-text {
+  margin: 0 0 1rem;
+  line-height: 1.7;
+  color: #cbd5e1;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.stat-card {
+  min-width: 140px;
+  padding: 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.stat-card h3 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #fff;
+}
+
+.stat-card span {
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+/* Toolkit */
+.toolkit-title {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+.toolkit {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.tool {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--c);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--c) 12%, transparent);
+  color: #f1f5f9;
+  font-size: 0.9rem;
+}
+
+.tool svg {
+  color: var(--c);
+  font-size: 1.1rem;
+}
+
+/* Resume button + social icons */
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 2.5rem;
+}
+
+.resume-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.9rem 1.8rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #fb923c, #a855f7);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+
+.resume-btn:hover {
+  transform: translateY(-2px);
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  color: #e2e8f0;
+  font-size: 1.2rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+.social-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #38bdf8;
+}
